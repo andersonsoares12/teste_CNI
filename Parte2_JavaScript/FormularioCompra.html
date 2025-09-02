@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Compra</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="number"], select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .top {
+            text-align: center;
+            color: blue;
+        }
+        .top_h2{
+            text-align: center;
+            color: rgb(0, 0, 0);
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        #mensagem-erro {
+            color: #dc3545;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        #resumo-solicitacao {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+    <div class="top"><h1>Avaliação técnica CNI</h1></div>
+
+    <div class="top_h2"><h2>Formulário de Solicitação de Compra</h2></div>
+    <form id="form-compra">
+        <div class="form-group">
+            <label for="nome">Nome do Solicitante:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+        </div>
+        <div class="form-group">
+            <label for="item">Item a ser Comprado:</label>
+             <input type="text" id="item" name="item" placeholder="Ex: Teclado sem fio">
+        </div>
+        <div class="form-group">
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" name="quantidade" min="1" placeholder="Digite a quantidade">
+        </div>
+        <div class="form-group">
+            <label for="prioridade">Prioridade:</label>
+            <select id="prioridade" name="prioridade">
+                <option value="">-- Selecione --</option>
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+        </div>
+        <button type="submit">Enviar Solicitação</button>
+    </form>
+
+    <div id="mensagem-erro"></div>
+    <div id="resumo-solicitacao" style="display: none;"></div>
+</div>
+
+    <script>
+        
+        document.getElementById('form-compra').addEventListener('submit', function(event) {
+           
+            event.preventDefault();
+
+           
+            const nomeInput = document.getElementById('nome');
+            const itemInput = document.getElementById('item');
+            const quantidadeInput = document.getElementById('quantidade');
+            const prioridadeInput = document.getElementById('prioridade');
+            
+            const mensagemErroDiv = document.getElementById('mensagem-erro');
+            const resumoDiv = document.getElementById('resumo-solicitacao');
+
+            mensagemErroDiv.textContent = '';
+            resumoDiv.style.display = 'none';
+            resumoDiv.innerHTML = '';
+
+            const nome = nomeInput.value.trim();
+            const item = itemInput.value.trim();
+            const quantidade = quantidadeInput.value;
+            const prioridade = prioridadeInput.value;
+
+            if (nome === '' || item === '' || quantidade === '' || prioridade === '') {
+                mensagemErroDiv.textContent = 'Erro: Todos os campos são obrigatórios!';
+                return;
+            }
+
+            if (parseInt(quantidade, 10) <= 0) {
+                mensagemErroDiv.textContent = 'Erro: A quantidade deve ser maior que zero!';
+                return;
+            }
+
+        
+            console.log('Validação OK. Exibindo resumo...');
+            
+            const resumoHTML = `
+                <h3>Resumo da Solicitação</h3>
+                <p><strong>Solicitante:</strong> ${nome}</p>
+                <p><strong>Item:</strong> ${item}</p>
+                <p><strong>Quantidade:</strong> ${quantidade}</p>
+                <p><strong>Prioridade:</strong> ${prioridade.charAt(0).toUpperCase() + prioridade.slice(1)}</p>
+            `;
+
+            resumoDiv.innerHTML = resumoHTML;
+            resumoDiv.style.display = 'block'; 
+            document.getElementById('form-compra').reset();
+        });
+    </script>
+
+</body>
+</html>

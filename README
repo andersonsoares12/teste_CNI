@@ -1,0 +1,38 @@
+# Solução da Avaliação Técnica - C# e JavaScript
+
+Este repositório contém a solução para a avaliação técnica dividida em duas partes: uma aplicação console em C# e um formulário web com JavaScript.
+
+## Parte 1 – C# (Sistema de Solicitação de Serviços)
+
+A aplicação console `SolicitacaoServicos` simula um sistema de registro de solicitações internas de uma escola.
+
+### Lógica Aplicada
+
+1.  **Classe `Solicitacao`**: Criei uma classe para representar cada solicitação, contendo propriedades para `NomeSolicitante`, `TipoServico`, `Descricao` e o `Protocolo` gerado.
+2.  **Leitura do Arquivo**: O programa lê o arquivo `solicitacoes.txt` linha por linha. Cada linha é dividida pelo caractere `;` para extrair os dados.
+3.  **Geração de Protocolo**: Um contador sequencial (`numeroProtocolo`) é inicializado em 1. A cada nova solicitação, ele é incrementado. O protocolo é formatado como `SC-XXXX/YYYY`,
+onde `XXXX` é o número sequencial com preenchimento de zeros à esquerda (`ToString("D4")`) e `YYYY` é o ano atual (`DateTime.Now.Year`).
+4.  **Armazenamento e Ordenação**: As solicitações são armazenadas em uma `List<Solicitacao>`. Ao final, antes de exibir, a lista é ordenada por `TipoServico` utilizando LINQ (`OrderBy`).
+5.  **Exibição**: Os resultados ordenados são impressos no console de forma clara.
+
+### Como Executar
+
+1.  Certifique-se de que o arquivo `solicitacoes.txt` está na mesma pasta do executável (geralmente `bin/Debug/netX.X`).
+2.  Navegue até a pasta do projeto C# via terminal.
+3.  Execute o comando: `dotnet run Program.cs`.
+
+## Parte 2 – JavaScript (Formulário de Compra)
+
+A página `FormularioCompra.html` simula um formulário de solicitação de compra.
+
+### Lógica Aplicada
+
+1.  **Estrutura HTML**: O formulário foi criado com campos de entrada (`input`, `select`) e `labels` para acessibilidade. Foram adicionados `divs` vazios para exibir mensagens de erro e o resumo da solicitação.
+2.  **Manipulação do DOM**: O script JavaScript, ao final do `body`, adiciona um "escutador de eventos" ao formulário. Ele aguarda o evento `submit`.
+3.  **Prevenção de Recarregamento**: `event.preventDefault()` é usado para impedir que o formulário recarregue a página, permitindo que o JavaScript controle o fluxo.
+4.  **Validação**: A função de validação pega o valor de cada campo (`.value`) e usa `.trim()` para remover espaços em branco. Ela verifica se algum campo está vazio. Se a validação falhar, uma mensagem de erro é exibida.
+5.  **Exibição Dinâmica**: Se a validação for bem-sucedida, a mensagem de erro é limpa e um resumo formatado com os dados do formulário é inserido dinamicamente no `div` de resumo, tornando-o visível.
+
+### Como Executar
+
+1.  Abra o arquivo `FormularioCompra.html` em qualquer navegador web moderno (Chrome, Firefox, Edge, etc.).

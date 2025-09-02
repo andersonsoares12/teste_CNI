@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\bin\Debug\net8.0\SolicitacaoServicos.exe
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\bin\Debug\net8.0\SolicitacaoServicos.deps.json
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\bin\Debug\net8.0\SolicitacaoServicos.runtimeconfig.json
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\bin\Debug\net8.0\SolicitacaoServicos.dll
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\bin\Debug\net8.0\SolicitacaoServicos.pdb
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.AssemblyInfo.cs
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.dll
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\refint\SolicitacaoServicos.dll
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.pdb
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\SolicitacaoServicos.genruntimeconfig.cache
+C:\Users\USER\Desktop\teste CNI\Parte1_CSharp\obj\Debug\net8.0\ref\SolicitacaoServicos.dll

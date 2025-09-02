@@ -1,0 +1,8 @@
+Ana Silva;TI;Instalação de software de edição
+Marcos Rocha;RH;Solicitação de declaração de trabalho
+Carlos Pereira;TI;Problema de conexão com a impressora
+Juliana Costa;Manutenção;Reparo de ar-condicionado na sala 12
+Beatriz Lima;RH;Alteração de dados cadastrais
+Fernando Dias;Manutenção;Troca de lâmpada queimada no corredor B
+Anderson Soares;TI;Atualização do sistema operacional dos computadores da sala 16
+Fernanda Moura;Manutenção;Verificação de vazamento no teto da sala 10
